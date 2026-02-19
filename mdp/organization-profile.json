@@ -1,0 +1,14 @@
+{
+  "AzureDevOps": {
+    "organizations": [
+      {
+        "url": "https://dev.azure.com/AzDOGHIntegration",
+        "projects": [],
+        "parallelism": 2
+      }
+    ],
+    "permissionProfile": {
+      "kind": "CreatorOnly"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "Name": "DevOpsInfrastructure Network Contributor",
+  "IsCustom": true,
+  "Description": "Can manage virtual networks for Managed DevOps Pools.",
+  "Actions": [
+    "Microsoft.Network/virtualNetworks/*/read",
+    "Microsoft.Network/virtualNetworks/subnets/join/action",
+    "Microsoft.Network/virtualNetworks/subnets/serviceAssociationLinks/validate/action",
+    "Microsoft.Network/virtualNetworks/subnets/serviceAssociationLinks/write",
+    "Microsoft.Network/virtualNetworks/subnets/serviceAssociationLinks/delete"
+  ],
+  "NotActions": [
+
+  ],
+  "AssignableScopes": [
+    "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroup}"
+  ]
+}

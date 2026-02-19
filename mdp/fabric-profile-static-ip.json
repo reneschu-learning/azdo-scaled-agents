@@ -1,0 +1,39 @@
+{
+  "vmss": {
+    "sku": {
+      "name": "Standard_D2as_v5"
+    },
+    "images": [
+      {
+        "aliases": [
+          "ubuntu-24.04",
+          "ubuntu-latest"
+        ],
+        "buffer": "100",
+        "wellKnownImageName": "ubuntu-24.04/latest"
+      },
+      {
+        "aliases": [
+          "windows-2022",
+          "windows-latest"
+        ],
+        "buffer": "0",
+        "wellKnownImageName": "windows-2022/latest"
+      }
+    ],
+    "osProfile": {
+      "secretsManagementSettings": {
+        "observedCertificates": [],
+        "keyExportable": false
+      },
+      "logonType": "Service"
+    },
+    "storageProfile": {
+      "osDiskStorageAccountType": "Standard",
+      "dataDisks": []
+    },
+    "networkProfile": {
+      "staticIpAddressCount": 1
+    }
+  }
+}

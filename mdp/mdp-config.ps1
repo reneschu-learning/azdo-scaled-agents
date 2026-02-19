@@ -1,0 +1,7 @@
+$devCenterName = "rs-mdp-dev-center"
+$devCenterProjectName = "rs-mdp-dev-project"
+$organizationName = "AzDOGHIntegration"
+$mdpPoolName = "rs-mdp-agents"
+$vNetName = "rs-mdp-vnet"
+$resourceSubnetName = "rs-resources-subnet"
+$mdpSubnetName = "rs-mdp-subnet"
